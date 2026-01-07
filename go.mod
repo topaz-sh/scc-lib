@@ -1,6 +1,6 @@
 module github.com/aserto-dev/scc-lib
 
-go 1.19
+go 1.23.0
 
 require (
 	github.com/Masterminds/sprig v2.22.0+incompatible
@@ -20,7 +20,7 @@ require (
 	github.com/stretchr/testify v1.8.2
 	github.com/xanzy/go-gitlab v0.81.0
 	golang.org/x/crypto v0.7.0
-	golang.org/x/oauth2 v0.6.0
+	golang.org/x/oauth2 v0.27.0
 	google.golang.org/grpc v1.54.0
 	k8s.io/utils v0.0.0-20230313181309-38a27ef9d749
 )
@@ -51,7 +51,6 @@ require (
 	golang.org/x/time v0.3.0 // indirect
 	golang.org/x/tools v0.6.0 // indirect
 	golang.org/x/xerrors v0.0.0-20220411194840-2f41105eb62f // indirect
-	google.golang.org/appengine v1.6.7 // indirect
 	google.golang.org/genproto v0.0.0-20230110181048-76db0878b65f // indirect
 	google.golang.org/protobuf v1.29.0 // indirect
 	gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c // indirect
